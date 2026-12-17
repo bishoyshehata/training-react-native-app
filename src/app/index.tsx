@@ -1,14 +1,17 @@
 import { ImageBackground } from "expo-image";
-import { Image, ScrollView, Text } from "react-native";
+import { Button, Image, Text, View } from "react-native";
+import { blue } from "react-native-reanimated/lib/typescript/Colors";
 
 export default function MyApp() {
   return (
-    <ScrollView
-       style={{ flex: 1, backgroundColor: "white" }}
-  contentContainerStyle={{
-    alignItems: "center",
-    paddingVertical: 20,
-  }}
+    <View
+      style={{
+        flex: 1,
+        backgroundColor: "white",
+
+        justifyContent: "center",
+        alignItems: "center",
+      }}
     >
       <Text
         style={{
@@ -42,231 +45,8 @@ export default function MyApp() {
         >
           first app
         </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
-      </ImageBackground>  <Text
-        style={{
-          color: "black",
-        }}
-      >
-        first app
-      </Text>
-      <Image
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      ></Image>
-      <ImageBackground
-        source={require("@/assets/images/icon.png")}
-        style={{
-          width: 100,
-          height: 100,
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-      >
-        <Text
-          style={{
-            color: "black",
-          }}
-        >
-          first app
-        </Text>
       </ImageBackground>
-    </ScrollView>
+      <Button  title="Sign In"  color = "red" onPress={()=> console.log("clicked")} disabled ={true}/>
+    </View>
   );
 }
