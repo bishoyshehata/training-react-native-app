@@ -1,8 +1,10 @@
 import { ImageBackground } from "expo-image";
-import { Button, Image, Pressable, Text, View } from "react-native";
-import { blue } from "react-native-reanimated/lib/typescript/Colors";
+import { useState } from "react";
+import { Button, Image, Modal, Pressable, Text, View } from "react-native";
+import { blue, red } from "react-native-reanimated/lib/typescript/Colors";
 
 export default function MyApp() {
+  const [isOpen, setIsOpen] = useState(true);
   return (
     <View
       style={{
@@ -13,6 +15,7 @@ export default function MyApp() {
         alignItems: "center",
       }}
     >
+    
       <Text
         style={{
           color: "black",
@@ -20,7 +23,8 @@ export default function MyApp() {
       >
         first app
       </Text>
-      <Image
+      
+       <Image
         source={require("@/assets/images/icon.png")}
         style={{
           width: 100,
@@ -61,6 +65,18 @@ export default function MyApp() {
       >
         <Text>click here</Text>
       </Pressable>
+        <Modal visible = {isOpen} 
+        animationType="fade"
+        
+        >
+        <Text>Take Care /n \n asdadads</Text>
+        <Text>Take Care /n \n asdadads</Text>
+        <Text>Take Care /n \n asdadads</Text>
+        <Text>Take Care /n \n asdadads</Text>
+        <Text>Take Care /n \n asdadads</Text>
+        <Text>Take Care /n \n asdadads</Text>
+        <Button title = "Okeys" onPress={()=> setIsOpen(false)}/>
+      </Modal>
     </View>
   );
 }
