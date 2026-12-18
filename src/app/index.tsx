@@ -1,5 +1,5 @@
 import { ImageBackground } from "expo-image";
-import { Button, Image, Text, View } from "react-native";
+import { Button, Image, Pressable, Text, View } from "react-native";
 import { blue } from "react-native-reanimated/lib/typescript/Colors";
 
 export default function MyApp() {
@@ -46,7 +46,21 @@ export default function MyApp() {
           first app
         </Text>
       </ImageBackground>
-      <Button  title="Sign In"  color = "red" onPress={()=> console.log("clicked")} disabled ={true}/>
+      <Button
+        title="Sign In"
+        color="red"
+        onPress={() => console.log("clicked")}
+        disabled={true}
+      />
+      <Pressable
+        onPress={() => console.log("press")}
+        onPressIn={() => console.log("onPressIn")}
+        onPressMove={() => console.log("onPressMove")}
+        onPressOut={() => console.log("onPressOut")}
+        onLongPress={() => console.log("onLongPress")}
+      >
+        <Text>click here</Text>
+      </Pressable>
     </View>
   );
 }
