@@ -9,7 +9,7 @@ export function Welcome({ name, country }) {
   );
 }
 const styles = StyleSheet.create({
-  text: { fontSize: 20, fontWeight: "condensed" },
+  text: { fontSize: 20, fontWeighthand: "condensed" },
   textName: {
     color: "red",
   },

@@ -1,30 +1,39 @@
 
-import {  Alert, Button, View } from "react-native";
-import Welcome from "../../components/welcome_message";export default function MyApp() {
+  import { Color } from "expo-router";
+import { StyleSheet, Text ,  View } from "react-native";
 
-  return (
-    <View
-      style={{
-        flex: 1,
-        backgroundColor: "white",
-        justifyContent: "center",
-      }}
-    >
-      <Button
-        title="Delete my account"
-        onPress={() =>
-          Alert.alert("Are you sure?", "You want to delete your account permanently.", [
-            {
-              text: "Yes",
-              onPress: () =>
-                Alert.alert("Your account deleted successfully"),
-            },
-            { text: "No" },
-          ])
-        }
-      />
+  export default function MyApp() {
 
-      <Welcome name="Bishoy" country="Alex" />
-    </View>
-  );
-}
+    return (
+      <View
+        style={{
+          flex: 1,
+          backgroundColor: "white",
+          justifyContent: "center",
+          alignItems : "center"
+        }}
+      >
+
+      <View style={boxStyle.boxStyle}>
+          <Text >Checking notes</Text>
+
+
+      </View>
+      </View>
+    );
+  }
+
+  const boxStyle = StyleSheet.create(
+    
+    {
+  boxStyle : { backgroundColor : "pink",
+                width : 200,
+                height : 200,
+              alignItems : "center", 
+              justifyContent : "center",
+              borderRadius : 20,
+              borderTopLeftRadius : 100
+              }
+  }
+
+)
