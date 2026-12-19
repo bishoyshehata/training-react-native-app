@@ -1,8 +1,7 @@
-import { useState } from "react";
-import { Alert, Button, View } from "react-native";
 
-export default function MyApp() {
-  const [isLoading, setIsLoading] = useState(true);
+import { Alert, Button, View } from "react-native";
+import Welcome from "../../components/welcome_message";export default function MyApp() {
+  
   return (
     <View
       style={{
@@ -14,19 +13,18 @@ export default function MyApp() {
       <Button
         title="Delete my account"
         onPress={() =>
-          Alert.alert(
-            "Are you sure?",
-            "you want to delete your account permanently.",
-            [
-              {
-                text: "yes",
-                onPress: () => Alert.alert("Your account deleted successfully"),
-              },
-              { text: "no" },
-            ],
-          )
+          Alert.alert("Are you sure?", "You want to delete your account permanently.", [
+            {
+              text: "Yes",
+              onPress: () =>
+                Alert.alert("Your account deleted successfully"),
+            },
+            { text: "No" },
+          ])
         }
       />
+
+      <Welcome name="Bishoy" country="Alex" />
     </View>
   );
 }
