@@ -1,7 +1,6 @@
 
-  import { Color } from "expo-router";
-import { StyleSheet, Text ,  View } from "react-native";
-
+import {   View } from "react-native";
+import Box from "../../components/box"
   export default function MyApp() {
 
     return (
@@ -14,33 +13,11 @@ import { StyleSheet, Text ,  View } from "react-native";
         }}
       >
 
-      <View style={boxStyle.boxStyle}>
-          <Text >Checking notes</Text>
-
-
-      </View>
+        <Box style = {{backgroundColor : "red"}}></Box>
+        <Box style = {{backgroundColor : "orange"}}></Box>
+        <Box style = {{backgroundColor : "blue"}}></Box>
+        <Box style = {{backgroundColor : "yellow"}}></Box>
+        <Box style = {{backgroundColor : "black"}}></Box>
       </View>
     );
   }
-
-  const boxStyle = StyleSheet.create(
-    
-    {
-  boxStyle : { backgroundColor : "pink",
-                width : 200,
-                height : 200,
-              alignItems : "center", 
-              justifyContent : "center",
-              borderRadius : 20,
-               shadowColor : "red",
-               shadowOpacity : 1 , 
-                shadowOffset : {
-                  width : 10, height : 10
-                },
-                shadowRadius : 10,
-                 
- 
-              }
-  }
-
-)
