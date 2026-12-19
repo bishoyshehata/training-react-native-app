@@ -1,7 +1,7 @@
 
-import { Alert, Button, View } from "react-native";
+import {  Alert, Button, View } from "react-native";
 import Welcome from "../../components/welcome_message";export default function MyApp() {
-  
+
   return (
     <View
       style={{
