@@ -14,8 +14,8 @@ const styles = StyleSheet.create(
 boxStyle : {
     margin: 10,
     padding: 20,
-    width: 200,
-    height: 100,
+
+
   }
   },
 );
