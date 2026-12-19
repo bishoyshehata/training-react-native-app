@@ -6,22 +6,22 @@ import Box from "../../components/box"
     return (
       <View  style = {styles.viewStyle} >
 
-        <Box style = {{backgroundColor : "red" , alignSelf : "flex-start" }}></Box>
-        <Box style = {{backgroundColor : "orange", alignSelf : "flex-end" }}></Box>
-        <Box style = {{backgroundColor : "blue", alignSelf : "center" }}></Box>
-        <Box style = {{backgroundColor : "black", alignSelf : "stretch" }}></Box>
-        <Box style = {{backgroundColor : "blue", alignSelf : "center" }}></Box>
-        <Box style = {{backgroundColor : "black", alignSelf : "stretch" }}></Box>
+        <Box style = {{backgroundColor : "red"  }}></Box>
+        <Box style = {{backgroundColor : "orange" }}></Box>
+        <Box style = {{backgroundColor : "blue" }}></Box>
+        <Box style = {{backgroundColor : "black"}}></Box>
+        <Box style = {{backgroundColor : "blue" }}></Box>
+        <Box style = {{backgroundColor : "black" }}></Box>
       </View>
     );
   }
 const styles = StyleSheet.create(
   {
     viewStyle : {
-          flex: 1,
-          
-          backgroundColor: "white",
-          justifyContent: "space-between",
+          height: 300,
+
+          flexWrap : "wrap",
+          backgroundColor: "darkgray",
   }
   }
 )

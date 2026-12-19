@@ -12,7 +12,6 @@ export default function Box({style}) {
 const styles = StyleSheet.create(
   {
 boxStyle : {
-    margin: 10,
     padding: 20,
 
 
