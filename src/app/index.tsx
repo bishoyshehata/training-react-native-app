@@ -32,7 +32,14 @@ import { StyleSheet, Text ,  View } from "react-native";
               alignItems : "center", 
               justifyContent : "center",
               borderRadius : 20,
-              borderTopLeftRadius : 100
+               shadowColor : "red",
+               shadowOpacity : 1 , 
+                shadowOffset : {
+                  width : 10, height : 10
+                },
+                shadowRadius : 10,
+                 
+ 
               }
   }
 
