@@ -7,7 +7,7 @@ import Box from "../../components/box"
       <View  style = {styles.viewStyle} >
 
         <Box style = {{backgroundColor : "red"  }}></Box>
-        <Box style = {{backgroundColor : "orange",flexShrink : 1 }}></Box>
+        <Box style = {{backgroundColor : "orange",flexGrow : 1 }}></Box>
 
       </View>
     );
@@ -16,7 +16,7 @@ const styles = StyleSheet.create(
   {
     viewStyle : {
       flex : 1,
-          width: 200,
+          
           flexDirection : "row",
           alignItems : "flex-start",
           backgroundColor: "darkgray",
