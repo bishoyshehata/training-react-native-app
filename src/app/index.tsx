@@ -1,91 +1,29 @@
 import {
+  FlatList,
   Platform,
   SafeAreaView,
-  ScrollView,
   StyleSheet,
   Text,
   View,
 } from "react-native";
+import { users } from "../app/data";
 export default function MyApp() {
-  const users = [
-    {
-      name: "Omar",
-      birthCountry: "Egypt",
-    },
-    {
-      name: "Ahmed",
-      birthCountry: "Saudi Arabia",
-    },
-    {
-      name: "John",
-      birthCountry: "United States",
-    },
-    {
-      name: "Sara",
-      birthCountry: "Canada",
-    },
-    {
-      name: "Mariam",
-      birthCountry: "Alexandria",
-    },
-    {
-      name: "Youssef",
-      birthCountry: "Germany",
-    },
-    {
-      name: "Nour",
-      birthCountry: "France",
-    },
-    {
-      name: "Adam",
-      birthCountry: "Australia",
-    },
-    {
-      name: "Laila",
-      birthCountry: "Italy",
-    },
-    {
-      name: "Karim",
-      birthCountry: "Japan",
-    },
-    {
-      name: "Mariam",
-      birthCountry: "Alexandria",
-    },
-    {
-      name: "Youssef",
-      birthCountry: "Germany",
-    },
-    {
-      name: "Nour",
-      birthCountry: "France",
-    },
-    {
-      name: "Adam",
-      birthCountry: "Australia",
-    },
-    {
-      name: "Laila",
-      birthCountry: "Italy",
-    },
-    {
-      name: "Karim",
-      birthCountry: "Japan",
-    },
-  ];
-
   return (
     <SafeAreaView style={styles.viewStyle}>
-      <ScrollView>
-        {users.map((user, index) => (
-          <View key={index} style={styles.card}>
-            <Text>
-              {index + 1}- {user.name}
-            </Text>
-          </View>
-        ))}
-      </ScrollView>
-      <View></View>
+      <FlatList
+        data={users}
+        renderItem={({ item, index }) => {
+          console.log(index)
+        return(
+             <View key={index} style={styles.card}>
+                <Text>
+                  {index + 1}- {item.name}
+                </Text>
+                <Text>{item.birthCountry}</Text>
+              </View>
+        )
+        }}
+      />
     </SafeAreaView>
   );
 }
