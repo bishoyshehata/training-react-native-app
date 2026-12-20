@@ -13,7 +13,6 @@ export default function MyApp() {
       <FlatList
         data={users}
         renderItem={({ item, index }) => {
-          console.log(index)
         return(
              <View key={index} style={styles.card}>
                 <Text>
@@ -24,6 +23,11 @@ export default function MyApp() {
         )
         }}
         ItemSeparatorComponent={()=> <View style={{height : 20}} />}
+        ListEmptyComponent={()=>(
+          <View>
+            <Text>Empty List</Text>
+          </View>
+        )}
       />
     </SafeAreaView>
   );
