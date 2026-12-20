@@ -2,33 +2,31 @@ import {
   FlatList,
   Platform,
   SafeAreaView,
+  SectionList,
   StyleSheet,
   Text,
   View,
 } from "react-native";
-import { users } from "../app/data";
+import { storeData } from "../app/data";
 export default function MyApp() {
   return (
     <SafeAreaView style={styles.viewStyle}>
-      <FlatList
-        data={users}
-        renderItem={({ item, index }) => {
-        return(
-             <View key={index} style={styles.card}>
-                <Text>
-                  {index + 1}- {item.name}
-                </Text>
-                <Text>{item.birthCountry}</Text>
-              </View>
-        )
-        }}
-        ItemSeparatorComponent={()=> <View style={{height : 20}} />}
-        ListEmptyComponent={()=>(
-          <View>
-            <Text>Empty List</Text>
-          </View>
-        )}
-      />
+     <SectionList sections={storeData}
+     renderItem={({item})=> (
+      <View style = {styles.card}>
+        <Text style = {styles.text}>{item}</Text>
+      </View>
+     )}
+     renderSectionHeader={({section}) =>(
+      <View>
+                <Text style = {styles.text}>{section.category}</Text>
+
+      </View>
+     )}
+     
+     >
+
+     </SectionList>
     </SafeAreaView>
   );
 }
@@ -48,8 +46,8 @@ const styles = StyleSheet.create({
   text: {
     ...Platform.select({
       ios: {
-        color: "white",
-        textAlign: "start",
+        color: "black",
+        textAlign: "center",
       },
       android: {
         color: "black",
