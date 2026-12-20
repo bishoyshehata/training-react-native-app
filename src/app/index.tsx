@@ -1,35 +1,25 @@
+import { useEffect, useState } from "react";
 import {
-  FlatList,
-  Platform,
   SafeAreaView,
-  SectionList,
   StyleSheet,
-  Text,
-  View,
+  Switch,
+  TextInput,
 } from "react-native";
-import { storeData } from "../app/data";
 export default function MyApp() {
+
+  const [isopen , setisopen] = useState(false)
+
+  useEffect(()=>{
+        console.log(isopen)
+
+  },[isopen])
   return (
     <SafeAreaView style={styles.viewStyle}>
-     <SectionList sections={storeData}
-     renderItem={({item})=> (
-      <View style = {styles.card}>
-        <Text style = {styles.text}>{item}</Text>
-      </View>
-     )}
-     renderSectionHeader={({section}) =>(
-      <View>
-                <Text style = {styles.text}>{section.category}</Text>
-
-      </View>
-     )}
-     
-     >
-
-     </SectionList>
+      <Switch />
     </SafeAreaView>
   );
 }
+
 const styles = StyleSheet.create({
   viewStyle: {
     flex: 1,
@@ -43,16 +33,14 @@ const styles = StyleSheet.create({
     margin: 10,
     padding: 10,
   },
+  inputText:{
+    margin : 10 ,
+    minHeight : 80 , 
+    borderWidth : 1,
+    borderRadius : 10 ,
+    padding : 10
+  },
   text: {
-    ...Platform.select({
-      ios: {
-        color: "black",
-        textAlign: "center",
-      },
-      android: {
-        color: "black",
-        textAlign: "center",
-      },
-    }),
+
   },
 });
