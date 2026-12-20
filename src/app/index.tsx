@@ -23,6 +23,7 @@ export default function MyApp() {
               </View>
         )
         }}
+        ItemSeparatorComponent={()=> <View style={{height : 20}} />}
       />
     </SafeAreaView>
   );
