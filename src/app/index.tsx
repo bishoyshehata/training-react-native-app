@@ -15,7 +15,12 @@ export default function MyApp() {
   },[isopen])
   return (
     <SafeAreaView style={styles.viewStyle}>
-      <Switch />
+      <Switch
+       value = {isopen} 
+       onValueChange={setisopen}
+       trackColor={{true : "blue" , false : "red"}}
+       ios_backgroundColor={"red"}
+       />
     </SafeAreaView>
   );
 }
